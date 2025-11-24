@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Epaper Downloader</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            width: 260px;
+            height: 340px;
+            border-radius: 18px;
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.18);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+            overflow: hidden;
+            cursor: pointer;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.5);
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.80;
+        }
+
+        .label {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            padding: 15px;
+            text-align: center;
+            background: rgba(0,0,0,0.5);
+            color: white;
+            font-size: 1.3rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- MINT CARD -->
+        <a href="/mint">
+            <div class="card">
+                <img src="1.jpg" alt="Mint">
+                <div class="label">Mint</div>
+            </div>
+        </a>
+
+        <!-- BUSINESS STANDARD CARD -->
+        <a href="/bs">
+            <div class="card">
+                <img src="2.jpg" alt="Business Standard">
+                <div class="label">Business Standard</div>
+            </div>
+        </a>
+
+    </div>
+</body>
+</html>
